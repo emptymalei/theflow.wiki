@@ -27,3 +27,7 @@ references:
 ## WIP Badge
 
 ![](https://img.shields.io/badge/WORK-IN%20PROGRESS-orange?style=for-the-badge)
+
+```
+![](https://img.shields.io/badge/WORK-IN%20PROGRESS-orange?style=for-the-badge)
+```
