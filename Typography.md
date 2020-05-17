@@ -24,3 +24,6 @@ references:
   - title: Title A
     link: https://google.com
 ```
+## WIP Badge
+
+![](https://img.shields.io/badge/WORK-IN%20PROGRESS-orange?style=for-the-badge)
